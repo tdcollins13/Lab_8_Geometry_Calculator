@@ -14,10 +14,23 @@ def area(width: float, height: float):
     """Calculates the area of a rectangle of given width and height
 
     Args:
-        width (float): Measurement of how wide the rectangle of interest is
-        height (float): Measurement of how tall the rectangle of interest is
+        width (float): Measurement (length) of how wide a rectangle is
+        height (float): Measurement (length) of how tall a rectangle is
 
     Returns:
         The total area (float) of a rectangle of given width and height
     """
     return width * height
+
+# Task-Based Function for rectangle perimeter
+def perimeter(width: float, height: float):
+    """Calculates the perimeter of a rectangle of given width and height
+
+    Args:
+        width (float): Measurement (length) of how wide a rectangle is
+        height (float): Measurement (length) of how tall a rectangle is
+
+    Returns:
+        The total perimeter (float) of a rectangle of given width and height
+    """
+    return (2*width) + (2*height)
