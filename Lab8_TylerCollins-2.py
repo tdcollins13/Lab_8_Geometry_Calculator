@@ -52,6 +52,19 @@ while not is_user_finished:
         # Circle Circumference
         else:
             print(f"\nThe circumference of the circle is {circumference(radius_input):.2f}")
+    
+    # Rectangle Calculations
+    elif calculation_choice == 3 or calculation_choice == 4:
+        width_input = float(input("\nEnter the width of the rectangle: "))
+        height_input = float(input("Enter the height of the rectangle: "))
+        # Rectangle Area
+        if calculation_choice == 3:
+            print("\nThe area of the rectangle is "
+                  f"{rectangle_area(width_input, height_input):.2f}")
+        # Rectangle Perimeter
+        else:
+            print(f"\nThe perimeter of the rectangle is "
+                  f"{perimeter(width_input, height_input):.2f}")
 
 # End of program message
 print("\nProgram Stopped. Goodbye!\n")
