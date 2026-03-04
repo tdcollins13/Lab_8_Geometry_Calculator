@@ -36,7 +36,19 @@ while not is_user_finished:
     print("3. Calculate Rectangle Area")
     print("4. Calculate Rectangle Perimeter")
     print("5. Exit Program\n")
-    calculation_choice = int(input("Enter your choice (1-5): "))
+    
+    # Input Validation for Calculation Choice
+    while True:
+        try:
+            calculation_choice = int(input("Enter your choice (1-5): "))
+            while calculation_choice < 1 or calculation_choice > 5:
+                print("ERROR: Input must be an integer 1-5 corresponding to "
+                "one of the options above.\n")
+                calculation_choice = int(input("Enter your choice (1-5): "))
+            break
+        except ValueError:
+            print("ERROR: Input must be an integer 1-5 corresponding to one of "
+            "the options above.\n")
 
     # Guard Clause 1: Exit Condition
     if calculation_choice == 5:
