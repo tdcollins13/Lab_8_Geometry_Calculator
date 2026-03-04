@@ -45,7 +45,17 @@ while not is_user_finished:
    
     # Circle Calculations
     elif calculation_choice == 1 or calculation_choice == 2:
-        radius_input = float(input("\nEnter the radius of the circle: "))
+        # Radius Input Validation
+        while True:
+            try:
+                radius_input = float(input("\nEnter the radius of the circle: "))
+                while radius_input <= 0:
+                    print("ERROR: Radius must be a positive, non-zero number.")
+                    radius_input = float(input("\nEnter the radius of the circle: "))
+                break
+            except ValueError:
+                print("ERROR: Cannot accept text as input. Radius must be a positive, non-zero number.")
+       
         # Circle Area
         if calculation_choice == 1:
             print(f"\nThe area of the circle is {circle_area(radius_input):.2f}")
