@@ -42,6 +42,16 @@ while not is_user_finished:
     if calculation_choice == 5:
         is_user_finished = True
         continue
+   
+    # Circle Calculations
+    elif calculation_choice == 1 or calculation_choice == 2:
+        radius_input = float(input("\nEnter the radius of the circle: "))
+        # Circle Area
+        if calculation_choice == 1:
+            print(f"\nThe area of the circle is {circle_area(radius_input):.2f}")
+        # Circle Circumference
+        else:
+            print(f"\nThe circumference of the circle is {circumference(radius_input):.2f}")
 
 # End of program message
 print("\nProgram Stopped. Goodbye!\n")
