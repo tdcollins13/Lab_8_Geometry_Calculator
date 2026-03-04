@@ -54,8 +54,8 @@ while not is_user_finished:
                     radius_input = float(input("\nEnter the radius of the circle: "))
                 break
             except ValueError:
-                print("ERROR: Cannot accept text as input. Radius must be a positive, non-zero number.")
-       
+                print("ERROR: Cannot accept text as input. Radius must be a " 
+                "positive, non-zero number.")
         # Circle Area
         if calculation_choice == 1:
             print(f"\nThe area of the circle is {circle_area(radius_input):.2f}")
@@ -65,8 +65,28 @@ while not is_user_finished:
     
     # Rectangle Calculations
     elif calculation_choice == 3 or calculation_choice == 4:
-        width_input = float(input("\nEnter the width of the rectangle: "))
-        height_input = float(input("Enter the height of the rectangle: "))
+        # Width Input Validation
+        while True:
+            try:
+                width_input = float(input("\nEnter the width of the rectangle: "))
+                while width_input <= 0:
+                    print("ERROR: Width must be a positive, non-zero number.")
+                    width_input = float(input("\nEnter the width of the rectangle: "))
+                break
+            except ValueError:
+                print("ERROR: Cannot accept text as input. Width must be a " 
+                "positive, non-zero number.")
+        # Height Input Validation
+        while True:
+            try:
+                height_input = float(input("\nEnter the height of the rectangle: "))
+                while height_input <= 0:
+                    print("ERROR: Height must be a positive, non-zero number.")
+                    height_input = float(input("\nEnter the height of the rectangle: "))
+                break
+            except ValueError:
+                print("ERROR: Cannot accept text as input. Height must be a " 
+                "positive, non-zero number.")
         # Rectangle Area
         if calculation_choice == 3:
             print("\nThe area of the rectangle is "
