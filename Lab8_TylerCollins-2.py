@@ -108,5 +108,8 @@ while not is_user_finished:
             print(f"\nThe perimeter of the rectangle is "
                   f"{perimeter(width_input, height_input):.2f}")
 
+    # Pause program so user can view the calculation result
+    pause_input = input("\nPress Enter to continue...")
+    
 # End of program message
 print("\nProgram Stopped. Goodbye!\n")
