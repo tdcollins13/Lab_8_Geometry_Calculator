@@ -13,6 +13,15 @@ requested calculation, and the result will be output to the terminal. The user
 may then choose to perform another calculation or exit the program.
 """
 
+# Import functions defined in other files/modules. Since two separate functions 
+# from different modules use the same local function name (area), aliases are 
+# necessary to distinguish between the two functions so corresponding function 
+# calls can be made in the correct places
+from circle import area as circle_area
+from circle import circumference
+from rectangle import area as rectangle_area
+from rectangle import perimeter
+
 # Loop to prompt user to request a calculation type, enter corresponding 
 # values, and output the results of the calculation. The loop then re-iterates 
 # where the user can exit the loop or request another calculation.
