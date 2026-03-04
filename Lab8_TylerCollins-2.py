@@ -28,3 +28,11 @@ while not is_user_finished:
     print("4. Calculate Rectangle Perimeter")
     print("5. Exit Program\n")
     calculation_choice = int(input("Enter your choice (1-5): "))
+
+    # Guard Clause 1: Exit Condition
+    if calculation_choice == 5:
+        is_user_finished = True
+        continue
+
+# End of program message
+print("\nProgram Stopped. Goodbye!\n")
